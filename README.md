@@ -11,6 +11,29 @@ A full-stack content repurposing platform composed of **four independent applica
 | **YouTube Clone (`StreamTube`)** | Next.js, Express + TypeScript | Web `:3002` · API `:4000` | MongoDB (`youtube-clone`) |
 | **Facebook Clone (`SocialBook`)** | Next.js, Express + TypeScript | Web `:3003` · API `:5000` | MongoDB (`facebook-clone`) |
 
+## Repository Structure
+
+```text
+.
+├── Repurpose-AI-Complete/
+│   └── project_combined/
+│       ├── backend/                 # FastAPI API (:8001), SQLAlchemy models, AI/FFmpeg services, pytest suite
+│       ├── frontend/                # Next.js 15 App Router web app (:3000)
+│       ├── INSTAGRAM_INTEGRATION.md # Instagram clone integration notes
+│       └── MULTI_CLIP_CREATOR.md    # Multi-clip video creator guide
+├── external_clones/
+│   ├── README.md                    # Guide for all 3 independent clones
+│   ├── instagram/instagram-clone-main/  # Instagram Clone (:3001)
+│   ├── youtube/youtube-clone-main/      # YouTube Clone - StreamTube (:3002 / :4000)
+│   └── facebook/facebook-clone-main/    # Facebook Clone - SocialBook (:3003 / :5000)
+├── docs/
+│   ├── README.md
+│   └── THREE_PROJECTS_INTEGRATION_FINAL_REPORT.md
+├── reports/                         # Team contribution, viva Q&A, and RACI PDFs
+├── .gitignore
+└── README.md
+```
+
 ## Core Capabilities
 
 - **AI Transcription & Summarization:** Local `Faster-Whisper` speech-to-text with hallucination filtering and transcript caching, plus `Ollama` (`qwen2.5:3b`) summarization and MMR diverse segment selection.
