@@ -52,8 +52,13 @@ external_clones/**/demo/media/
 *.mp3
 *.m4a
 
-# Local agent skills (not part of the app)
+# Local agent skills & scratch files (not part of the app)
 .agents/
+scratch/
+AGENTS.md
+CLAUDE.md
+Repurpose-AI-Complete/project_combined/backend/debug_*.py
+Repurpose-AI-Complete/project_combined/backend/test_*.py
 
 # Logs, archives & OS junk
 *.zip
