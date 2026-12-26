@@ -59,6 +59,7 @@ AGENTS.md
 CLAUDE.md
 Repurpose-AI-Complete/project_combined/backend/debug_*.py
 Repurpose-AI-Complete/project_combined/backend/test_*.py
+external_clones/youtube/youtube-clone-main/*/yarn.lock
 
 # Logs, archives & OS junk
 *.zip
