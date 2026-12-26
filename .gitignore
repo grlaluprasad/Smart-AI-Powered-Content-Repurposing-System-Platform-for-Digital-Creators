@@ -52,6 +52,9 @@ external_clones/**/demo/media/
 *.mp3
 *.m4a
 
+# Local agent skills (not part of the app)
+.agents/
+
 # Logs, archives & OS junk
 *.zip
 *.tar
