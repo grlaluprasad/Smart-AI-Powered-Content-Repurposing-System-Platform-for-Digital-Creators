@@ -1,0 +1,18 @@
+{
+  "python_version": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "cuda_available": false,
+  "cuda_version": null,
+  "gpu_name": null,
+  "gpu_memory_mb": null,
+  "packages": {
+    "torch": "2.15.0+cpu",
+    "transformers": null,
+    "faster_whisper": "1.2.1",
+    "accelerate": null,
+    "torchaudio": null,
+    "jiwer": "installed"
+  }
+}
