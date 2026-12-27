@@ -73,5 +73,5 @@ Ensure MongoDB is running locally on `127.0.0.1:27017` when running the YouTube 
 
 ## Verification Baseline
 
-- Backend automated tests (`pytest`): `75 passed`
-- Frontend TypeScript check (`npx tsc --noEmit`): `0 errors`
+- backend automated tests (`pytest`): `75 passed`
+- frontend TypeScript check (`npx tsc --noEmit`): `0 errors`
